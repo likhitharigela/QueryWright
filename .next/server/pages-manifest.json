@@ -1,0 +1,15 @@
+{
+  "/_app": "pages/_app.js",
+  "/_error": "pages/_error.js",
+  "/_document": "pages/_document.js",
+  "/api/students": "pages/api/students.js",
+  "/api/applications": "pages/api/applications.js",
+  "/student/dashboard": "pages/student/dashboard.js",
+  "/api/resumes": "pages/api/resumes.js",
+  "/": "pages/index.js",
+  "/analytics": "pages/analytics.js",
+  "/api/stats/jobs-per-company": "pages/api/stats/jobs-per-company.js",
+  "/api/stats/applications-by-status": "pages/api/stats/applications-by-status.js",
+  "/api/stats/cgpa-distribution": "pages/api/stats/cgpa-distribution.js",
+  "/api/application/[id]": "pages/api/application/[id].js"
+}

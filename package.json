@@ -1,0 +1,28 @@
+{
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "devDependencies": {
+    "@prisma/client": "^6.15.0",
+    "@types/formidable": "^3.4.5",
+    "@types/node": "^24.3.1",
+    "@types/react": "19.1.12",
+    "prisma": "^6.15.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  },
+  "prisma": {
+    "seed": "ts-node prisma/seed.ts"
+  },
+  "dependencies": {
+    "formidable": "^3.5.4",
+    "next": "^15.5.2",
+    "pdf-parse": "^1.1.1",
+    "plotly.js-basic-dist": "^3.1.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-plotly.js": "^2.6.0"
+  }
+}
